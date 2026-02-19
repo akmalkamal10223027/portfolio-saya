@@ -89,45 +89,81 @@ function App() {
   const galleryImages = [
     {
       id: 1,
-      url: "images/foto1.jpg",
+      url: "images/foto1.png",
       category: "personal",
       title: "Foto Profil",
       description: "Foto profil pribadi",
     },
     {
       id: 2,
-      url: "images/foto2.jpg",
-      category: "travel",
+      url: "images/profil2.jpeg",
+      category: "personal",
       title: "Wisata Bandung",
       description: "Liburan ke Bandung 2024",
     },
     {
       id: 3,
-      url: "images/foto3.jpg",
-      category: "event",
+      url: "images/profil3.jpeg",
+      category: "hobby",
       title: "Seminar Kampus",
       description: "Menghadiri seminar teknologi di kampus",
     },
     {
       id: 4,
-      url: "images/foto4.jpg",
+      url: "images/hobi1.jpeg",
       category: "hobby",
       title: "Fotografi",
       description: "Hobi fotografi di waktu luang",
     },
     {
       id: 5,
-      url: "images/foto5.jpg",
-      category: "personal",
+      url: "images/hobi2.jpeg",
+      category: "travel",
       title: "Keluarga",
       description: "Momen bersama keluarga",
     },
     {
       id: 6,
-      url: "images/foto6.jpg",
+      url: "images/hob3.jpeg",
       category: "travel",
-      title: "Gunung Tangkuban Perahu",
-      description: "Wisata ke Tangkuban Perahu",
+      title: "Djogja",
+      description: "Pantai Parangperintis",
+    },
+
+    {
+      id: 7,
+      url: "images/profil5.jpeg",
+      category: "hobby",
+      title: "Djogja",
+      description: "Pantai Parangperintis",
+    },
+    {
+      id: 8,
+      url: "images/profil6.jpeg",
+      category: "personal",
+      title: "Djogja",
+      description: "Pantai Parangperintis",
+    },
+    {
+      id: 9,
+      url: "images/kul1.jpeg",
+      category: "kuliah",
+      title: "STTC",
+      description: "Timses",
+    },
+    {
+      id: 10,
+      url: "images/kul2.jpeg",
+      category: "kuliah",
+      title: "STTC",
+      description: "Timses",
+    },
+    {
+      id: 11,
+      url: "images/kul3.jpeg",
+      category: "kuliah",
+      title: "STTC",
+      description: "Timses",
     },
   ];
 
@@ -735,7 +771,7 @@ function App() {
               { key: "all", label: "Semua", icon: "📸" },
               { key: "personal", label: "Pribadi", icon: "👤" },
               { key: "travel", label: "Travel", icon: "✈️" },
-              { key: "event", label: "Event", icon: "🎉" },
+              { key: "kuliah", label: "kuliah", icon: "🎓" },
               { key: "hobby", label: "Hobi", icon: "🎯" },
             ].map((filter) => (
               <button
@@ -872,7 +908,7 @@ function App() {
         )}
       </section>
 
-      {/* Contact Section */}
+      {/* Contact Section - Mobile Responsive */}
       <section
         id="contact"
         className="py-12 md:py-20 bg-gradient-to-br from-primary to-secondary"
@@ -881,11 +917,11 @@ function App() {
           <div className="grid md:grid-cols-2 gap-8 md:gap-12">
             <div className="text-white">
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6">
-                Mari Bekerja Sama!
+                Rencanakan hidup dengan selaras dengan alam!
               </h2>
               <p className="text-white/90 text-sm md:text-lg mb-6 md:mb-8">
-                Punya ide proyek menarik? Jangan ragu untuk menghubungi saya.
-                Saya siap membantu mewujudkan visi Anda.
+                Hidup akan terasa indah saat kita belajar bersyukur atas hal
+                kecil yang sering terabaikan..
               </p>
 
               <div className="space-y-4 md:space-y-6">
@@ -896,7 +932,7 @@ function App() {
                   <div>
                     <p className="text-white/70 text-xs md:text-sm">Email</p>
                     <p className="font-semibold text-sm md:text-base">
-                      your.email@example.com
+                      kamaludin10223027@student.sttcipasung.ac.id
                     </p>
                   </div>
                 </div>
@@ -908,46 +944,32 @@ function App() {
                   <div>
                     <p className="text-white/70 text-xs md:text-sm">Lokasi</p>
                     <p className="font-semibold text-sm md:text-base">
-                      Indonesia
+                      Mangunreja
                     </p>
                   </div>
                 </div>
 
                 <div className="flex gap-3 md:gap-4 mt-6 md:mt-8">
-                  <a
-                    href="https://instagram.com/username-anda"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-10 h-10 md:w-12 md:h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition text-xl"
-                    title="Instagram"
-                  >
-                    📷
-                  </a>
-                  <a
-                    href="https://facebook.com/username-anda"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-10 h-10 md:w-12 md:h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition text-xl"
-                    title="Facebook"
-                  >
-                    f
-                  </a>
-                  <a
-                    href="https://wa.me/6281234567890"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-10 h-10 md:w-12 md:h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition text-xl"
-                    title="WhatsApp"
-                  >
-                    📱
-                  </a>
+                  {["GitHub", "LinkedIn", "Instagram"].map((social) => (
+                    <a
+                      key={social}
+                      href="https://github.com/akmalkamal10223027"
+                      className="w-10 h-10 md:w-12 md:h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition"
+                    >
+                      <span className="text-white font-semibold text-xs md:text-sm">
+                        {social[0]}
+                      </span>
+                    </a>
+                  ))}
                 </div>
               </div>
             </div>
 
+            {/* Form dengan Formspree */}
             <div className="bg-white p-6 md:p-8 rounded-2xl shadow-2xl">
               <form
-                onSubmit={handleFormSubmit}
+                action="https://formspree.io/f/mwvnqjzl"
+                method="POST"
                 className="space-y-4 md:space-y-6"
               >
                 <div>
@@ -956,10 +978,7 @@ function App() {
                   </label>
                   <input
                     type="text"
-                    value={formData.name}
-                    onChange={(e) =>
-                      setFormData({ ...formData, name: e.target.value })
-                    }
+                    name="name"
                     required
                     className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-sm md:text-base"
                     placeholder="Nama Anda"
@@ -972,10 +991,7 @@ function App() {
                   </label>
                   <input
                     type="email"
-                    value={formData.email}
-                    onChange={(e) =>
-                      setFormData({ ...formData, email: e.target.value })
-                    }
+                    name="email"
                     required
                     className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-sm md:text-base"
                     placeholder="email@example.com"
@@ -987,22 +1003,13 @@ function App() {
                     Pesan
                   </label>
                   <textarea
-                    value={formData.message}
-                    onChange={(e) =>
-                      setFormData({ ...formData, message: e.target.value })
-                    }
+                    name="message"
                     required
                     rows="4"
                     className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-sm md:text-base"
                     placeholder="Tulis pesan Anda..."
                   ></textarea>
                 </div>
-
-                {formStatus && (
-                  <div className="p-4 bg-green-100 text-green-700 rounded-lg text-sm md:text-base">
-                    {formStatus}
-                  </div>
-                )}
 
                 <button
                   type="submit"
@@ -1020,8 +1027,7 @@ function App() {
       <footer className="bg-dark text-white py-6 md:py-8">
         <div className="max-w-6xl mx-auto px-4 text-center">
           <p className="text-slate-400 text-sm md:text-base">
-            © {new Date().getFullYear()} Portofolio. Dibuat dengan ❤️
-            menggunakan React & Tailwind CSS
+            © {new Date().getFullYear()} See you semuanyaaa
           </p>
           <button
             onClick={() => scrollToSection("home")}
