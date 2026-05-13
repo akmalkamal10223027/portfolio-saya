@@ -932,7 +932,7 @@ function App() {
                   <div>
                     <p className="text-white/70 text-xs md:text-sm">Email</p>
                     <p className="font-semibold text-sm md:text-base">
-                      kamaludin10223027@student.sttcipasung.ac.id
+                      kamalakmal017@gmail.com
                     </p>
                   </div>
                 </div>
